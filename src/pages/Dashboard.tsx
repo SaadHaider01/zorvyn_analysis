@@ -73,7 +73,6 @@ const Dashboard: React.FC = () => {
     const trendData = Array.from({ length: 6 }).map((_, i) => {
       const date = subMonths(now, i);
       const monthLabel = format(date, 'MMM');
-      const start = startOfMonth(date);
       const end = endOfMonth(date);
 
       // Cumulative balance up to the end of this month

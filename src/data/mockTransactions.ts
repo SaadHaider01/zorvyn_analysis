@@ -1,17 +1,6 @@
 import { subMonths, subDays, format } from 'date-fns';
 import type { Transaction, Category } from '../types';
 
-const categories: Category[] = [
-  'Food',
-  'Rent',
-  'Salary',
-  'Travel',
-  'Shopping',
-  'Utilities',
-  'Entertainment',
-  'Freelance'
-];
-
 const merchants: Record<Category, string[]> = {
   Food: ['Whole Foods', 'Uber Eats', 'Starbucks', 'Chipotle', 'Sweetgreen'],
   Rent: ['Modern Living LLC', 'City Apartments'],
@@ -23,7 +12,7 @@ const merchants: Record<Category, string[]> = {
   Freelance: ['Upwork', 'Fiverr', 'Direct Client']
 };
 
-const generateMockTransactions = (): Transaction[] => {
+export const generateMockTransactions = (): Transaction[] => {
   const transactions: Transaction[] = [];
   const now = new Date();
 
