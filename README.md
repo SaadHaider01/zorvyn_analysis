@@ -2,7 +2,14 @@
 
 A professional, high-performance finance dashboard built with React, Vite, TypeScript, and Tailwind CSS. Featuring real-time insights, role-based access control, and a glassmorphism design system.
 
-![Finance Dashboard](https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=2070&ixlib=rb-4.0.3)
+![Finance Dashboard](./screenshots/dashboard-preview.png)
+
+## 📸 Screenshots
+
+<div align="center">
+  <img src="./public/screenshots/dashboard-preview.png" alt="Finance Dashboard Preview" width="100%">
+  <p><em>Premium Dark Mode Dashboard with Real-time INR (₹) Financial Tracking</em></p>
+</div>
 
 ## 🚀 Tech Stack
 
