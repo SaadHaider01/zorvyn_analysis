@@ -2,7 +2,6 @@
 
 A professional, high-performance finance dashboard built with React, Vite, TypeScript, and Tailwind CSS. Featuring real-time insights, role-based access control, and a glassmorphism design system.
 
-![Finance Dashboard](./screenshots/dashboard-preview.png)
 
 ## 📸 Screenshots
 
